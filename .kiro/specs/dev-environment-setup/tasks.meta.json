@@ -1,0 +1,274 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `docker-compose.yml`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270414161
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270423618
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270466451
+      }
+    ],
+    "1.2 Create `.env.example`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270415294
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270424389
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270466653
+      }
+    ],
+    "2.1 Extend `.gitignore`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270415489
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270425223
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270467111
+      }
+    ],
+    "2.2 Create `.gitattributes`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270415639
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270425785
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270467422
+      }
+    ],
+    "2.3 Create `.kiroignore`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270415830
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270426385
+      },
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270468213
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270604014
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270678326
+      }
+    ],
+    "3. Create `.devcontainer/devcontainer.json`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270415992
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270604606
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270679107
+      }
+    ],
+    "4.1 Create `scripts/smoke-check.sh`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270416218
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270682468
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270732054
+      }
+    ],
+    "4.2 Create `scripts/smoke-check.ps1`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270416381
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270683010
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270732719
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270416498
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270736853
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270781186
+      }
+    ],
+    "6. Create `README.md`": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270416741
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270787017
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270819344
+      }
+    ],
+    "7. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270416882
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270819946
+      },
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270949205
+      }
+    ],
+    "1. Create the Compose stack and environment template": [
+      {
+        "executionId": "19a3d024-35b7-4fd8-b9da-cbb21a8b6221",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270466758
+      }
+    ],
+    "2. Create repository hygiene files": [
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270678549
+      }
+    ],
+    "4. Create the smoke-check scripts": [
+      {
+        "executionId": "abddd73c-ce8e-4768-af78-aa1f373467c8",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796270732827
+      }
+    ],
+    "1.3 Verify the Compose configuration": [
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271075634
+      },
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271082112
+      },
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271159466
+      }
+    ],
+    "2.4 Verify ignore rules": [
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271076370
+      },
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271081579
+      },
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271159734
+      }
+    ],
+    "4.3 Run static checks on the scripts": [
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271077236
+      },
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271080778
+      },
+      {
+        "executionId": "f99adebd-c6de-4367-a894-09ae5e2b7e7b",
+        "chatSessionId": "sess_d5e1c4ca-5282-4ea9-801f-f0270a76671e",
+        "timestamp": 1796271160314
+      }
+    ]
+  }
+}
