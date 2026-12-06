@@ -9,6 +9,8 @@ VALID = {
     "SESSION_SECRET": "placeholder",
     "FRONTEND_ORIGIN": "http://localhost:5173/",
     "COOKIE_SECURE": "true",
+    "UPLOAD_DIR": "/data/uploads",
+    "SAMPLE_DATA_DIR": "/sample-data",
 }
 
 

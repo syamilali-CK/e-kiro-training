@@ -7,6 +7,8 @@ import pytest
 os.environ.setdefault("SESSION_SECRET", "test-only-session-secret")
 os.environ.setdefault("FRONTEND_ORIGIN", "http://localhost:5173")
 os.environ.setdefault("COOKIE_SECURE", "false")
+os.environ.setdefault("UPLOAD_DIR", "/data/uploads")
+os.environ.setdefault("SAMPLE_DATA_DIR", "/sample-data")
 
 from alembic import command  # noqa: E402
 from alembic.config import Config  # noqa: E402

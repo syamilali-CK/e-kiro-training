@@ -32,9 +32,13 @@ services:
       SEED_APPLICANT2_PASSWORD: ${SEED_APPLICANT2_PASSWORD:?SEED_APPLICANT2_PASSWORD is not set, copy .env.example to .env}
       SEED_OFFICER_PASSWORD: ${SEED_OFFICER_PASSWORD:?SEED_OFFICER_PASSWORD is not set, copy .env.example to .env}
       SEED_ADMIN_PASSWORD: ${SEED_ADMIN_PASSWORD:?SEED_ADMIN_PASSWORD is not set, copy .env.example to .env}
+      UPLOAD_DIR: ${UPLOAD_DIR:?UPLOAD_DIR is not set, copy .env.example to .env}
+      SAMPLE_DATA_DIR: ${SAMPLE_DATA_DIR:?SAMPLE_DATA_DIR is not set, copy .env.example to .env}
     command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
     volumes:
       - ./backend:/app
+      - ./sample-data:/sample-data:ro
+      - uploads:/data/uploads
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
       interval: 5s
@@ -65,4 +69,5 @@ services:
 
 volumes:
   pgdata:
+  uploads:
   frontend_node_modules:

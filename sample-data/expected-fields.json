@@ -1,0 +1,76 @@
+{
+  "documents": [
+    {
+      "file_name": "sample-death-certificate-01.txt",
+      "document_type": "death_certificate",
+      "registered_case": { "full_name": "Ali bin Fiktif", "ic_number": "000101-01-0001" },
+      "fields": [
+        { "field_name": "full_name", "value": "ALI BIN FIKTIF", "source_text": "Name of deceased: ALI BIN FIKTIF", "confidence": "high" },
+        { "field_name": "ic_number", "value": "000101-01-0001", "source_text": "IC number: 000101-01-0001", "confidence": "high" },
+        { "field_name": "date_of_death", "value": "01 January 2026", "source_text": "Date of death: 01 January 2026", "confidence": "high" }
+      ],
+      "expected_flags": []
+    },
+    {
+      "file_name": "sample-death-certificate-02-missing-date.txt",
+      "document_type": "death_certificate",
+      "registered_case": { "full_name": "Bakar bin Contoh", "ic_number": "000202-02-0002" },
+      "fields": [
+        { "field_name": "full_name", "value": "BAKAR BIN CONTOH", "source_text": "Name of deceased: BAKAR BIN CONTOH", "confidence": "high" },
+        { "field_name": "ic_number", "value": "000202-02-0002", "source_text": "IC number: 000202-02-0002", "confidence": "high" }
+      ],
+      "expected_flags": [
+        { "field_name": "date_of_death", "code": "missing" }
+      ]
+    },
+    {
+      "file_name": "sample-death-certificate-03-uncertain.txt",
+      "document_type": "death_certificate",
+      "registered_case": { "full_name": "Che Sampel binti Reka", "ic_number": "000303-03-0003" },
+      "fields": [
+        { "field_name": "full_name", "value": "CHE SAMPEL BINTI REKA", "source_text": "Name of deceased: CHE SAMPEL BINTI REKA", "confidence": "high" },
+        { "field_name": "ic_number", "value": "000303-03-0003", "source_text": "IC number: 000303-03-0003", "confidence": "high" },
+        { "field_name": "date_of_death", "value": "03 March 2026", "source_text": "Date of death: 03 March 2026", "confidence": "low" }
+      ],
+      "expected_flags": [
+        { "field_name": "date_of_death", "code": "uncertain" }
+      ]
+    },
+    {
+      "file_name": "sample-death-certificate-04-name-mismatch.txt",
+      "document_type": "death_certificate",
+      "registered_case": { "full_name": "Daud bin Rekaan", "ic_number": "000404-04-0004" },
+      "fields": [
+        { "field_name": "full_name", "value": "DAUD BIN PALSU", "source_text": "Name of deceased: DAUD BIN PALSU", "confidence": "high" },
+        { "field_name": "ic_number", "value": "000404-04-0004", "source_text": "IC number: 000404-04-0004", "confidence": "high" },
+        { "field_name": "date_of_death", "value": "04 April 2026", "source_text": "Date of death: 04 April 2026", "confidence": "high" }
+      ],
+      "expected_flags": [
+        { "field_name": "full_name", "code": "mismatch" }
+      ]
+    },
+    {
+      "file_name": "sample-death-certificate-05-ic-mismatch.txt",
+      "document_type": "death_certificate",
+      "registered_case": { "full_name": "Eman binti Tiruan", "ic_number": "000505-05-0005" },
+      "fields": [
+        { "field_name": "full_name", "value": "EMAN BINTI TIRUAN", "source_text": "Name of deceased: EMAN BINTI TIRUAN", "confidence": "high" },
+        { "field_name": "ic_number", "value": "000505-05-0599", "source_text": "IC number: 000505-05-0599", "confidence": "high" },
+        { "field_name": "date_of_death", "value": "05 May 2026", "source_text": "Date of death: 05 May 2026", "confidence": "high" }
+      ],
+      "expected_flags": [
+        { "field_name": "ic_number", "code": "mismatch" }
+      ]
+    },
+    {
+      "file_name": "sample-ic-copy-01.txt",
+      "document_type": "ic_copy",
+      "registered_case": { "full_name": "Farid bin Ujian", "ic_number": "000606-06-0006" },
+      "fields": [
+        { "field_name": "full_name", "value": "FARID BIN UJIAN", "source_text": "Name: FARID BIN UJIAN", "confidence": "high" },
+        { "field_name": "ic_number", "value": "000606-06-0006", "source_text": "IC number: 000606-06-0006", "confidence": "high" }
+      ],
+      "expected_flags": []
+    }
+  ]
+}
