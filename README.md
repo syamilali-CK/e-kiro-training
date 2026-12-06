@@ -1,6 +1,6 @@
 # e-Faraid Inheritance Module
 
-e-Faraid Inheritance Module is a training prototype for MAIS officers and applicants. This repository currently holds the development environment only: a PostgreSQL 16 database run by Docker Compose, plus configuration and smoke-check scripts.
+e-Faraid Inheritance Module is a training prototype for MAIS officers and applicants. This repository holds a PostgreSQL 16 database, a FastAPI backend and a React frontend, all run by Docker Compose, plus configuration and smoke-check scripts.
 
 ## Scope
 
@@ -13,13 +13,13 @@ Out of scope:
 - Estate distribution
 - Any cloud resources
 
-## Planned stack
+## Stack
 
 - Frontend: React with TypeScript on Vite, TanStack Router and Query, Tailwind CSS
 - Backend: FastAPI, Pydantic, SQLAlchemy, Alembic
-- Database: PostgreSQL 16 (present now, in Docker Compose)
+- Database: PostgreSQL 16
 
-Frontend and backend code are not yet present. Only the database and its tooling exist.
+All three run as Docker Compose services: `db`, `backend` and `frontend`.
 
 ## Prerequisites
 
@@ -42,7 +42,7 @@ Frontend and backend code are not yet present. Only the database and its tooling
    Copy-Item .env.example .env
    ```
 
-2. Start the database:
+2. Start the stack:
 
    ```bash
    docker compose up -d
@@ -64,7 +64,15 @@ Frontend and backend code are not yet present. Only the database and its tooling
 
    Each check prints `OK: <check>` or `FAIL: <check>`. The script exits with code 0 when every check passes and 1 otherwise.
 
-4. Stop the database:
+4. Run the tests and seed the fictional training users (the stack must be running):
+
+   ```bash
+   docker compose exec backend pytest
+   docker compose exec frontend npm test -- --run
+   docker compose exec backend python -m app.seed
+   ```
+
+5. Stop the stack:
 
    ```bash
    docker compose down
